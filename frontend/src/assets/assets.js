@@ -7,9 +7,9 @@ import office from './office.webp';
 import team from './team.jpg';
 import backgroundImg from './background.png';
 import careerAdvisor from './careeradvisor.png';
-import resumeOpt from './resumeOpt.png';
-import resumeMark from './resumeMark.png';
-import techTrain from './TechTrain.png';
+import resumeOpt from './resumeopt.png';
+import resumeMark from './resumemark.png';
+import techTrain from './techtrain.png';
 import onBoarding from './onboarding.png';
 
 const assets = {
