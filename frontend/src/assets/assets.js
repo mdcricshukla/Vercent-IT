@@ -1,22 +1,22 @@
 import banner from './banner.png';
 import bannerCopy from './banner-copy.png';
-import AboutBanner from './About-banner.png';
-import ServicesBanner from './services.png';
+import aboutBanner from './about-banner.png';
+import servicesBanner from './services.png';
 import logo from './logo.png';
 import office from './office.webp';
-import team from './team.jpg'
-import backgroundImg from './background.png'
-import careerAdvisor from './careerAdvisor.png'
-import resumeOpt from './resumeOpt.png'
-import resumeMark from './resumeMark.png'
-import TechTrain from './TechTrain.png'
-import onBoarding from './onBoading.png'
+import team from './team.jpg';
+import backgroundImg from './background.png';
+import careerAdvisor from './careeradvisor.png';
+import resumeOpt from './resumeOpt.png';
+import resumeMark from './resumeMark.png';
+import techTrain from './TechTrain.png';
+import onBoarding from './onboarding.png';
 
 const assets = {
     banner,
     bannerCopy,
-    AboutBanner,
-    ServicesBanner,
+    aboutBanner,
+    servicesBanner,
     logo,
     office,
     team,
@@ -24,8 +24,8 @@ const assets = {
     careerAdvisor,
     resumeOpt,
     resumeMark,
-    TechTrain,
+    techTrain,
     onBoarding
-}
+};
 
 export default assets;
